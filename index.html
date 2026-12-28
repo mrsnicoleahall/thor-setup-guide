@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up your AYN Thor like mine</title>
+<meta name="description" content="A beginner's guide to setting up an AYN Thor: the apps, the settings, the Cocoon home screen and something useful on the bottom screen.">
+<meta name="theme-color" content="#06021a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Set up your AYN Thor like mine">
+<meta property="og:description" content="A beginner's guide: the apps, the settings, the Cocoon home screen and something useful on the bottom screen.">
+<meta property="og:url" content="https://mrsnicoleahall.github.io/thor-setup-guide/">
+<meta property="og:image" content="https://mrsnicoleahall.github.io/thor-setup-guide/img/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/tile-screens.webp" type="image/webp">
+<link rel="preload" href="fonts/Orbitron.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page" id="top">
+
+<header class="thor">
+  <div class="half lid">
+    <div class="screen top" id="screen">
+      <img src="img/hero-home.webp" alt="" width="960" height="540">
+      <h1>Set up your AYN Thor like mine</h1>
+      <p class="now" aria-hidden="true"><span></span><small></small></p>
+    </div>
+  </div>
+  <div class="hinge"></div>
+  <div class="half base">
+    <svg class="keys" viewBox="0 0 46 150" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="23" cy="34" r="15"/><circle cx="23" cy="34" r="8"/><path d="M17 88h12v11h11v12H29v11H17v-11H6V99h11z" stroke-linejoin="round"/></svg>
+    <nav class="screen bottom" aria-label="Sections">
+      <ul class="tiles">
+        <li><a class="tile" href="#ready" data-line="The card, the folders and your games" style="--art:url(img/tile-ready.webp)"><span>Get ready</span></a></li>
+        <li><a class="tile" href="#start" data-line="Updates and the settings to change once" style="--art:url(img/tile-start.webp)"><span>First start</span></a></li>
+        <li><a class="tile" href="#apps" data-line="What to install, and the real links" style="--art:url(img/tile-apps.webp)"><span>Apps</span></a></li>
+        <li><a class="tile" href="#emulators" data-line="My settings for each console" style="--art:url(img/tile-emulators.webp)"><span>Emulators</span></a></li>
+        <li><a class="tile" href="#cocoon" data-line="The home screen that ties it together" style="--art:url(img/tile-cocoon.webp)"><span>Cocoon</span></a></li>
+        <li><a class="tile" href="#screens" data-line="Maps, bags and teams down below" style="--art:url(img/tile-screens.webp)"><span>Two screens</span></a></li>
+        <li><a class="tile" href="#pokemon" data-line="Which app plays which game, and hacks" style="--art:url(img/tile-pokemon.webp)"><span>Pokémon</span></a></li>
+        <li><a class="tile" href="#saves" data-line="Keep your saves, stretch the battery" style="--art:url(img/tile-saves.webp)"><span>Saves &amp; battery</span></a></li>
+        <li><a class="tile" href="#fixes" data-line="When a game won't start" style="--art:url(img/tile-fixes.webp)"><span>Fixes</span></a></li>
+      </ul>
+    </nav>
+    <svg class="keys" viewBox="0 0 46 150" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="23" cy="20" r="6.5"/><circle cx="9" cy="34" r="6.5"/><circle cx="37" cy="34" r="6.5"/><circle cx="23" cy="48" r="6.5"/><circle cx="23" cy="105" r="15"/><circle cx="23" cy="105" r="8"/></svg>
+  </div>
+</header>
+
+<main class="guide">
+  <p class="intro">My Thor opens on a page of folders, one for each series I play. I press A on a cover and the game starts in the right emulator, often with a map or my team on the bottom screen.</p>
+  <p class="intro">This is how to get yours doing the same, even if you've never touched an Android handheld. Give it an afternoon. Go top to bottom, or tap a tile to jump.</p>
+  <p>Mine is a Thor Max with a 512 GB microSD card. The steps should be the same on the other models. The Lite has an older chip, so expect less from it with Switch, PS2 and Wii U games.</p>
+  <p><b>Only have an hour?</b> Do Get ready and First start, then set up RetroArch, WatermelonDS and Cocoon. That covers Game Boy through DS. Add the rest whenever you like.</p>
+  <div class="warn"><p><b>You bring the games.</b> There are no games, BIOS files or console keys here, and no links to any. To copy your own cartridges and discs, start at <a href="https://dumping.guide/">dumping.guide</a>.</p></div>
+
+  <section id="ready">
+    <h2>Get ready</h2>
+    <p>You can do all of this on a computer before the Thor arrives.</p>
+    <ol>
+      <li><b>Get a microSD card.</b> Mine is 512 GB and rated A2 and U3. Buy a known brand from a shop you trust, because fake cards are common.</li>
+      <li><b>Make a folder called <code>ROMs</code> on the card,</b> with one folder inside it for each console you'll play. Cocoon recognizes a console by its folder name, so spell them exactly like this:
+        <ul class="names" style="margin-top:.8rem">
+          <li>Game Boy <code>gb</code></li><li>Game Boy Color <code>gbc</code></li><li>Game Boy Advance <code>gba</code></li><li>Nintendo DS <code>nds</code></li><li>Nintendo 3DS <code>n3ds</code></li><li>NES <code>nes</code></li><li>Super Nintendo <code>snes</code></li><li>Nintendo 64 <code>n64</code></li><li>GameCube <code>gc</code></li><li>Wii <code>wii</code></li><li>Wii U <code>wiiu</code></li><li>PlayStation 2 <code>ps2</code></li><li>Switch <code>switch</code></li>
+        </ul>
+      </li>
+      <li><b>Copy your games into those folders.</b> 3DS and older play fine from the card.</li>
+      <li><b>Keep Switch games for the Thor itself.</b> They load fastest from its built-in storage. I use <code>ROMs/switch</code> for the games and <code>Updates/switch</code> for their updates and DLC.</li>
+      <li><b>Two consoles need files from your own hardware.</b> PS2 needs a BIOS. Switch needs your console's keys and firmware. Everything else here runs without them.</li>
+    </ol>
+    <p class="check">You're ready when the card shows a ROMs folder with your console folders inside it.</p>
+  </section>
+
+  <section id="start">
+    <h2>First start</h2>
+    <ol>
+      <li>Look over the hinge and both screens, then charge it.</li>
+      <li>Turn it on and follow the setup: language, Wi-Fi, Google account.</li>
+      <li>Update it: <b>Settings → System → Thor OTA</b>. Some versions call it Odin FOTA.</li>
+      <li>Put the card in. If Android offers to format it or use it as phone storage, say no. That erases it.</li>
+    </ol>
+    <h3>Settings to change once</h3>
+    <p>The Thor has two menus of its own. The <b>AYN menu</b> is the small button under the bottom screen. <b>Thor Settings</b> is the gear you see after swiping down twice from the top. Some versions say Odin Settings.</p>
+    <table>
+      <tbody>
+        <tr><th scope="row">Performance Mode</th><td>Standard for DS and older. High for 3DS, Wii U and Switch. (AYN menu → Settings)</td></tr>
+        <tr><th scope="row">Fan Control</th><td>Smart. (AYN menu → Settings)</td></tr>
+        <tr><th scope="row">Controller Settings</th><td>Leave it on Standard. The button setup in this guide expects that. (Thor Settings)</td></tr>
+        <tr><th scope="row">Joystick Calibration</th><td>Run it once, then the gamepad test. (Thor Settings)</td></tr>
+        <tr><th scope="row">Charging Limit</th><td>Mine stops at 80%, which is kinder to the battery. (Thor Settings)</td></tr>
+        <tr><th scope="row">Auto-rotate</th><td>Off, or some apps turn the top screen sideways. (Swipe down from the top)</td></tr>
+      </tbody>
+    </table>
+    <h3>Good to know</h3>
+    <ul>
+      <li><b>Buttons stopped working?</b> Tap the screen the game is on. The buttons follow the last screen you touched.</li>
+      <li><b>A thin white line sweeping across the screen</b> is burn-in protection, not a fault.</li>
+      <li><b>Play Store won't open?</b> In Thor Settings, tap Register Google Services.</li>
+    </ul>
+    <p class="check">You're done when Thor OTA says you're up to date and every button lights up in the gamepad test.</p>
+  </section>
+
+  <section id="apps">
+    <h2>Apps</h2>
+    <p>Most of these aren't in the Play Store. You download an <b>APK</b>, which is just an Android app file, from the maker's own page and open it in the Files app. The first time, Android stops you: tap <b>Settings</b>, turn on <b>Allow from this source</b>, go back and tap <b>Install</b>.</p>
+    <div class="warn"><p><b>Only use the makers' own pages.</b> Some of these apps have lookalike sites. PKForge's maker, for one, warns that pkforgeapp.com isn't theirs. Every link below goes to the real thing, and every app is free to download.</p></div>
+    <h3>Start with these</h3>
+    <ul class="apps">
+      <li><a href="https://www.retroarch.com/?page=platforms">RetroArch</a><span>Game Boy, GBA, NES, SNES and N64. Pick the Android AArch64 version.</span></li>
+      <li><a href="https://pokedaisy.com/">PokeDaisy</a><span>Pokémon from Game Boy to DS, with your team, map and bag on the bottom screen.</span></li>
+      <li><a href="https://github.com/SapphireRhodonite/WatermelonDS/releases/latest">WatermelonDS</a><span>DS on both screens.</span></li>
+      <li><a href="https://github.com/azahar-emu/azahar/releases/latest">Azahar</a><span>3DS on both screens. Get the file with "android-vanilla" in its name, ending in .apk.</span></li>
+      <li><a href="https://dolphin-emu.org/download/">Dolphin</a><span>GameCube and Wii.</span></li>
+      <li><a href="https://github.com/inssekt/CocoonFE/releases/latest">Cocoon</a><span>The home screen. Install it now, but open it last, once your emulators work.</span></li>
+      <li><a href="https://github.com/ImranR98/Obtainium/releases/latest">Obtainium</a><span>Tells you when any of the GitHub apps here has an update. Paste in an app's link to add it.</span></li>
+    </ul>
+    <h3>Add these when you want them</h3>
+    <ul class="apps">
+      <li><a href="https://eden-emu.dev/">Eden</a><span>Switch.</span></li>
+      <li><a href="https://github.com/igawa6/eden-duo/releases/latest">Eden Duo</a><span>Eden with a live companion on the bottom screen for more than 60 games.</span></li>
+      <li><a href="https://github.com/igawa6/peanuts-native/releases/latest">Peanuts Native</a><span>Builds some Switch games, from your own copy, to run without an emulator. On mine, Breath of the Wild and Tears of the Kingdom hold about 60 fps in their opening areas. Save this one for last.</span></li>
+      <li><a href="https://github.com/ARMSX2/ARMSX2/releases/latest">ARMSX2</a><span>PS2. The Thor runs Android 13, so take the file with "a13" in its name.</span></li>
+      <li><a href="https://github.com/SapphireRhodonite/Cemu/releases/latest">Cemu for Android</a><span>Wii U, with the GamePad on the bottom screen.</span></li>
+      <li><a href="https://github.com/sofianeelhor/PKForge/releases/latest">PKForge</a><span>Moves Pokémon between your saves.</span></li>
+      <li><a href="https://github.com/ziksanchez/NaviaXP-Updates/releases/latest">NaviaXP</a><span>Pokémon fan games made for PC, such as Reborn, Insurgence and Infinite Fusion.</span></li>
+      <li><a href="https://github.com/Thor-Wayfinder/thor-wayfinder/releases/latest">Wayfinder</a><span>Swaps apps between the two screens and gives games their own buttons.</span></li>
+      <li><a href="https://github.com/AurelioB/ClusterTune/releases/latest">ClusterTune</a><span>Slows the chip for light games, so the battery lasts longer.</span></li>
+      <li><a href="https://github.com/chenxiaolong/BasicSync/releases/latest">BasicSync</a><span>Copies your saves to your computer over Wi-Fi.</span></li>
+      <li><a href="https://github.com/Droid-Deck/DroidDeck/releases/latest">DroidDeck</a><span>Runs PC games from your own Steam library on the Thor itself.</span></li>
+      <li><a href="https://play.google.com/store/apps/details?id=com.nvidia.geforcenow">GeForce NOW</a><span>Streams the PC games that are too heavy for the Thor. Needs good Wi-Fi.</span></li>
+    </ul>
+    <p class="check">You're done when each emulator opens once without an error.</p>
+  </section>
+
+  <section id="emulators">
+    <h2>Emulators</h2>
+    <p>Set up one console at a time and start a game in it before you move on. If a game works here, it will work from Cocoon later. These are my settings. Anything I don't mention, leave alone.</p>
+
+    <details><summary><span>RetroArch<small>Game Boy, GBA, NES, SNES, N64</small></span></summary><div>
+      <ol>
+        <li><b>Online Updater → Core Downloader.</b> A core is the part that plays one console. Get Gambatte (Game Boy and Color), mGBA (Advance), Mesen (NES), Snes9x (SNES) and Mupen64Plus-Next GLES3 (N64).</li>
+        <li><b>Settings → Saving:</b> turn off <b>Auto Load State</b>. Left on, it can put you back to an older moment than your real save. Turn off <b>Sort Saves into Folders by Core Name</b> too, so every save sits in <code>RetroArch/saves</code>.</li>
+        <li>Turn off <b>Display Overlay</b> to hide the touch buttons.</li>
+        <li><b>Load Content</b>, then pick a game from your card.</li>
+      </ol>
+      <p>My shortcuts, under Settings → Input → Hotkeys: hold Select, then X for the menu, R2 to fast forward, or Start twice to quit.</p>
+      <p><b>For N64,</b> start a game, open the menu and go to Core Options. Set <b>RDP Plugin</b> to GLideN64, <b>RSP Plugin</b> to HLE and <b>Native Resolution Factor</b> to 4x. Don't pick ParaLLEl, which only gave me a black screen. If the buttons do nothing, set <b>Settings → Latency → Polling Behavior</b> to Early.</p>
+    </div></details>
+
+    <details><summary><span>WatermelonDS<small>Nintendo DS</small></span></summary><div>
+      <ol>
+        <li>Tap <b>Set ROM directory</b> and choose <code>ROMs/nds</code>.</li>
+        <li><b>Video:</b> Renderer OpenGL, Internal resolution 3x, Dual screen presets <b>Internal: Top, External: Bottom</b>.</li>
+        <li>Black lines in Pokémon? Turn on <b>Conservative coverage fix</b> at the bottom of Video.</li>
+        <li><b>Input → Key mapping:</b> A and B start out swapped, and so do X and Y. Map all four again. I put Fast Forward (Toggle) on R2.</li>
+        <li><b>Input → Soft input behaviour:</b> Always invisible.</li>
+        <li><b>Save Files:</b> turn off <b>Save next to ROM file</b> and pick one folder for all DS saves. It makes backups easy.</li>
+      </ol>
+      <p>The Thor's Back button opens the menu, where Exit is.</p>
+    </div></details>
+
+    <details><summary><span>Azahar<small>Nintendo 3DS</small></span></summary><div>
+      <ol>
+        <li>When it asks for a user folder, make one called <code>Azahar</code> on the built-in storage. Then point Applications at <code>ROMs/n3ds</code>.</li>
+        <li><b>Settings → Graphics:</b> Vulkan, Internal Resolution 4x, Disable Right Eye Render on.</li>
+        <li><b>Settings → Layout:</b> Landscape Screen Layout <b>Single Screen</b>, Secondary Display Layout <b>Bottom Screen</b>.</li>
+        <li><b>Settings → Gamepad → Auto-Map Controller,</b> then press A. No buttons work until you do this.</li>
+        <li>In a game, press Back → Overlay Options and turn off <b>Show Controller Overlay</b>.</li>
+      </ol>
+      <p>Game updates are .cia files. Open the ••• menu, choose Install CIA file and pick them.</p>
+      <p>Azahar only opens decrypted games. If it says your ROM is encrypted, that copy won't run.</p>
+    </div></details>
+
+    <details><summary><span>Dolphin<small>GameCube and Wii</small></span></summary><div>
+      <ol>
+        <li>Tap <b>Add Games</b> and choose <code>ROMs/gc</code>. Do it again for <code>ROMs/wii</code>.</li>
+        <li><b>Graphics:</b> Vulkan, Internal Resolution 3x.</li>
+        <li><b>GameCube settings:</b> set Slot A to <b>GCI Folder</b> before you play. Each game then keeps its own save file, which PKForge can read. Switching later starts you on an empty memory card.</li>
+      </ol>
+      <p>The Thor's Back button opens the menu, and Exit Emulation is at the bottom.</p>
+    </div></details>
+
+    <details><summary><span>Eden<small>Switch</small></span></summary><div>
+      <ol>
+        <li>Choose your own <code>prod.keys</code>, then your firmware file, still zipped.</li>
+        <li>Add <code>ROMs/switch</code> as a <b>Games</b> folder.</li>
+        <li>In Manage game folders, tap <b>+ → External Content</b> and add <code>Updates/switch</code>. Don't add it as Games, or your updates won't load when you start from Cocoon.</li>
+        <li><b>GPU driver manager → Fetch.</b> I use Mr. Purple Turnip T23 on my Max. The Lite has a different chip, so take the one Eden recommends there.</li>
+        <li><b>Settings → Controls → Player 1:</b> Auto-map a controller, pick <b>Odin Controller</b>, and set the type to <b>Handheld</b>. The Let's Go games only work that way.</li>
+      </ol>
+      <p>A game can stutter for its first few minutes while Eden prepares the graphics. That's normal.</p>
+      <p>Eden Duo keeps its own settings and saves, so do these steps again in it. To add a companion, download it from the <a href="https://github.com/igawa6/eden-duo-companions">companions page</a> and install it from the game's Add-ons menu.</p>
+    </div></details>
+
+    <details><summary><span>ARMSX2<small>PlayStation 2</small></span></summary><div>
+      <ol>
+        <li>Pick a data folder, then the folder your BIOS is in, then <code>ROMs/ps2</code>.</li>
+        <li>Skip the GPU driver download and leave Automatic Performance Tuning off.</li>
+        <li><b>Settings:</b> Renderer → Upscale 2x, and Controls → On-Screen Controls off.</li>
+      </ol>
+      <p>If a game asks to format the memory card, that means its own save file, not your microSD card. Say yes only while it's empty.</p>
+    </div></details>
+
+    <details><summary><span>Cemu<small>Wii U</small></span></summary><div>
+      <ol>
+        <li><b>Settings → General settings → Add game path:</b> choose <code>ROMs/wiiu</code>. I use .wua files.</li>
+        <li><b>Settings → Input settings → Controller 1:</b> Wii U GamePad, then Setup all inputs → Odin Controller.</li>
+        <li>In a game, press Back → <b>Show PAD</b>, then Back → <b>External PAD screen</b>. The GamePad moves to the bottom screen.</li>
+      </ol>
+      <p>Expect about ten minutes of stutter the first time you play each game.</p>
+    </div></details>
+
+    <p class="check">You're done when one game for each console starts, and the buttons work in it.</p>
+  </section>
+
+  <section id="cocoon">
+    <h2>Cocoon</h2>
+    <p>Cocoon turns the Thor into a console. It shows your covers, starts each game in the right emulator, and it's what the Home button brings you back to.</p>
+    <ol>
+      <li>Open it and choose Cocoon as your Home app.</li>
+      <li>For its data, make a folder called <code>Cocoon</code> on the built-in storage.</li>
+      <li>Pick your <code>ROMs</code> folder and let it scan. If your Switch games are on the built-in storage, add that folder as well under <b>Settings → Library &amp; Data → Platforms</b>.</li>
+      <li>On the same page, open each platform and choose its <b>Default Player</b>, which is the emulator it uses.</li>
+    </ol>
+    <table>
+      <tbody>
+        <tr><th scope="row">A</th><td>Open a folder or start a game</td></tr>
+        <tr><th scope="row">Y</th><td>The tile's menu: change its name, picture or emulator, or choose which screen it opens on</td></tr>
+        <tr><th scope="row">X</th><td>Swap the two screens</td></tr>
+        <tr><th scope="row">Start</th><td>New folders, search, moving tiles and settings</td></tr>
+      </tbody>
+    </table>
+    <div class="warn"><p><b>A settings page opens on top of every game?</b> Cocoon is asking for Usage Access so it can count your play time. Either allow it, or turn off Game Session Tracking in Cocoon's settings.</p></div>
+
+    <h3>My folders</h3>
+    <p>I sort by series, not by console, so Home is only folders. It's easier to pick something when I'm not scrolling past hundreds of covers.</p>
+    <ul class="folders">
+      <li><img src="img/folder-pokemon.webp" alt="Pokémon" width="256" height="256" loading="lazy"></li>
+      <li><img src="img/folder-creatures.webp" alt="Creature Collectors" width="256" height="256" loading="lazy"></li>
+      <li><img src="img/folder-zelda.webp" alt="Zelda" width="256" height="256" loading="lazy"></li>
+      <li><img src="img/folder-rpgs.webp" alt="RPGs" width="256" height="256" loading="lazy"></li>
+      <li><img src="img/folder-dragon-quest.webp" alt="Dragon Quest" width="256" height="256" loading="lazy"></li>
+      <li><img src="img/folder-persona.webp" alt="Persona and SMT" width="256" height="256" loading="lazy"></li>
+      <li><img src="img/folder-cozy.webp" alt="Cozy" width="256" height="256" loading="lazy"></li>
+      <li><img src="img/folder-zombies.webp" alt="Zombies" width="256" height="256" loading="lazy"></li>
+      <li><img src="img/folder-online.webp" alt="Online" width="256" height="256" loading="lazy"></li>
+      <li><img src="img/folder-watch.webp" alt="Watch" width="256" height="256" loading="lazy"></li>
+      <li><img src="img/folder-misc.webp" alt="Misc" width="256" height="256" loading="lazy"></li>
+      <li><img src="img/folder-utilities.webp" alt="Utilities" width="256" height="256" loading="lazy"></li>
+    </ul>
+    <p>To make one, press <b>Start → New → New Folder</b>. To move games into it, use <b>Start → Edit Grid</b>. Folders can go inside folders: my Pokémon folder has its own for mainline games, side games, fan games and apps.</p>
+
+    <h3>My theme, if you want it</h3>
+    <p>This look is a free Cocoon theme I put on GitHub, called Thor Neon Space. It has a wallpaper for each screen and matching art for 27 consoles and Cocoon's own folders.</p>
+    <img class="shot" src="img/theme.webp" alt="Thor Neon Space on both screens: a ringed pink planet on top, neon console tiles below" width="1610" height="540" loading="lazy">
+    <p style="margin-top:1.2rem"><a class="button" href="https://github.com/mrsnicoleahall/thor-neon-space-theme/releases/latest">Get Thor Neon Space</a></p>
+    <p>Download the .zip and leave it zipped. In Cocoon, open <b>Settings → Personalization → Theme → Import ZIP</b> and choose it. Not your style? Cocoon has <a href="https://cocoon-shell.com/themes/">plenty of others</a>.</p>
+    <p class="check">You're done when Home brings you to your folders, and A starts a game.</p>
+  </section>
+
+  <section id="screens">
+    <h2>Two screens</h2>
+    <p>DS, 3DS and Wii U games use both screens by themselves. These give the bottom one a job in everything else.</p>
+    <table>
+      <thead><tr><th scope="col">Playing</th><th scope="col">On the bottom screen</th></tr></thead>
+      <tbody>
+        <tr><td>Pokémon, Game Boy to DS</td><td><a href="https://pokedaisy.com/">PokeDaisy</a> shows your team, bag, map and battle help. On DS games you tap to switch between it and the touch screen.</td></tr>
+        <tr><td>Switch games</td><td><a href="https://github.com/igawa6/eden-duo-companions">Eden Duo companions</a> add maps, menus and quests. I made the ones for Dragon Quest Builders 1 and 2, Disney Dreamlight Valley and The Witcher 3, and started the one for Dragon Quest XI S.</td></tr>
+        <tr><td>A Link to the Past</td><td><a href="https://github.com/samyost1/zelda3-android/releases/latest">Zelda3</a>: your map and items</td></tr>
+        <tr><td>The Minish Cap</td><td><a href="https://github.com/samyost1/tmc-android/releases/latest">Project Picori</a>: a live map and touch items</td></tr>
+        <tr><td>Twilight Princess</td><td><a href="https://github.com/igawa6/dusklight/releases/latest">Dusklight, dual-screen build</a>: a map and items, like a 3DS game</td></tr>
+        <tr><td>Oracle of Ages and Seasons</td><td><a href="https://github.com/ChimeraGaming/PixelNavigator/releases/latest">PixelNavigator</a>: a live map. It needs a RetroArch nightly build from June 2026 or later.</td></tr>
+      </tbody>
+    </table>
+    <p>The three Zelda apps are fan-made rebuilds that need your own copy of the game.</p>
+    <h3>Handy moves</h3>
+    <ul>
+      <li><b>Open something below:</b> in Cocoon, press Y on it, then Launch → Bottom screen. I keep YouTube there.</li>
+      <li><b>Swap the screens:</b> with Wayfinder, I hold the AYN button. I also set holding Back to close the top app.</li>
+      <li><b>Turn the bottom screen off:</b> AYN menu → Mode. It saves battery.</li>
+    </ul>
+    <p>If Android won't let you switch on Wayfinder's accessibility access, open Settings → Apps → Wayfinder → ⋮ → <b>Allow restricted settings</b> and try again.</p>
+    <p class="check">You're done when something useful sits under your game.</p>
+  </section>
+
+  <section id="pokemon">
+    <h2>Pokémon</h2>
+    <table>
+      <thead><tr><th scope="col">Games</th><th scope="col">Play them in</th></tr></thead>
+      <tbody>
+        <tr><td>Red to Black 2 and White 2</td><td>PokeDaisy</td></tr>
+        <tr><td>X and Y to Ultra Sun and Ultra Moon</td><td>Azahar</td></tr>
+        <tr><td>Colosseum and XD</td><td>Dolphin</td></tr>
+        <tr><td>Stadium and Snap</td><td>RetroArch</td></tr>
+        <tr><td>Let's Go to Legends: Z-A</td><td>Eden or Eden Duo</td></tr>
+        <tr><td>Luminescent Platinum</td><td>Eden Duo</td></tr>
+      </tbody>
+    </table>
+    <h3>ROM hacks</h3>
+    <p>A hack usually comes as a small patch file that you add to your own copy of the original game.</p>
+    <ol>
+      <li>Read the hack's page to see which game and version it needs.</li>
+      <li>Open <a href="https://www.marcrobledo.com/RomPatcher.js/">Rom Patcher JS</a> in a browser, choose your game and the patch, then tap Apply patch.</li>
+      <li>Put the new file in <code>ROMs/gba</code> or <code>ROMs/nds</code> and rescan in Cocoon.</li>
+      <li>Drop it on the ROM check at <a href="https://pokedaisy.com/">pokedaisy.com</a> to see if the companion can read it. If it can't, the game still plays.</li>
+    </ol>
+    <p>Unbound, Radical Red and Renegade Platinum are three on mine that work with the companion.</p>
+    <h3>Moving Pokémon between games</h3>
+    <p>PKForge opens your saves and moves Pokémon between them. Three rules keep them safe:</p>
+    <ol>
+      <li>Save inside the game, not with a save state.</li>
+      <li>Close the emulator completely before you open PKForge.</li>
+      <li>Afterwards, load your in-game save. Loading an older save state undoes the move.</li>
+    </ol>
+    <div class="warn"><p><b>Never sign your real Nintendo Account into an emulator.</b> For Pokémon HOME, use the official app.</p></div>
+  </section>
+
+  <section id="saves">
+    <h2>Saves &amp; battery</h2>
+    <h3>Keep your saves</h3>
+    <p>Save inside the game first. Save states are a bonus, and they can break when an emulator updates. Then copy these folders to a computer now and then, and always before updating an emulator:</p>
+    <table>
+      <tbody>
+        <tr><th scope="row">RetroArch, PokeDaisy</th><td><code>RetroArch/saves</code>. During PokeDaisy's setup, choose this same folder.</td></tr>
+        <tr><th scope="row">DS</th><td>The save folder you picked in WatermelonDS</td></tr>
+        <tr><th scope="row">3DS</th><td><code>Azahar/sdmc</code></td></tr>
+        <tr><th scope="row">GameCube</th><td>Dolphin Emulator → <code>GC</code></td></tr>
+        <tr><th scope="row">Switch</th><td>Eden and Eden Duo → <code>nand/user/save</code>, one for each</td></tr>
+        <tr><th scope="row">Peanuts Native</th><td>Hold the game's cover, then Saves → Back up saves</td></tr>
+      </tbody>
+    </table>
+    <p>I let <a href="https://syncthing.net/">Syncthing</a> do it: the Syncthing app on the computer, BasicSync on the Thor, and they copy over Wi-Fi with no cloud in between.</p>
+    <p>Back up Cocoon as well, under <b>Settings → System &amp; Advance → Backup</b>. It brings back every folder and picture if you ever reset.</p>
+    <div class="warn"><p><b>Don't uninstall an emulator to fix it</b> until you've copied its saves out. Dolphin, Eden and Dusklight keep theirs inside the app, so uninstalling deletes them.</p></div>
+    <h3>Make the battery last</h3>
+    <p>ClusterTune sets how fast the chip may run in each app. This is mine:</p>
+    <table>
+      <tbody>
+        <tr><th scope="row">Medium Underclock</th><td>RetroArch, WatermelonDS, PokeDaisy, NaviaXP, GeForce NOW</td></tr>
+        <tr><th scope="row">Small Underclock</th><td>Dolphin, Eden Duo</td></tr>
+        <tr><th scope="row">Stock (full speed)</th><td>Azahar, Eden, Peanuts Native, Cemu, ARMSX2, DroidDeck</td></tr>
+      </tbody>
+    </table>
+    <p>If a game slows down, move its app one step toward Stock. If the battery suddenly drains faster, open ClusterTune once. Android sometimes closes it when memory runs low, and your settings stop until you do.</p>
+  </section>
+
+  <section id="fixes">
+    <h2>Fixes</h2>
+    <details><summary>Black screen after pressing A</summary><div><p>Start the game inside its emulator. If it works there, the emulator choice in Cocoon is wrong: press Y → Edit → Player. If it doesn't, go back to that emulator's settings above.</p></div></details>
+    <details><summary>The buttons do nothing</summary><div><p>Tap the screen the game is on. Then check that Controller Settings in Thor Settings is still on Standard, and map the buttons again in the emulator.</p></div></details>
+    <details><summary>A Play Store game ignores the buttons</summary><div><p>Give that one game Xbox mode. With it open, swipe down twice from the top, go to the third page and turn on <b>Floating icon</b>. Pull the handle in from the right edge, tap <b>Gamepad</b> and choose <b>XBox Style</b>. It changes back when you leave the game.</p></div></details>
+    <details><summary>It's too slow</summary><div><p>Set Performance Mode to High. Then lower the emulator's resolution one step at a time. If you use ClusterTune, set that app to Stock. In Switch and Wii U games, some stutter at the start is normal.</p></div></details>
+    <details><summary>A game isn't in Cocoon</summary><div><p>Check that it's in the right folder and the folder name matches the list in Get ready. Then use Settings → Library &amp; Data → Rescan Games.</p></div></details>
+    <details><summary>PKForge can't find my save</summary><div><p>Save inside the game and close the emulator first. Make sure you linked the folder the emulator really uses. For GameCube, Dolphin has to be on GCI Folder.</p></div></details>
+    <details><summary>My progress went backwards</summary><div><p>An old save state loaded over your real save. Turn off Auto Load State in RetroArch, start the game again and use its own Continue.</p></div></details>
+    <details><summary>The battery percentage jumps around</summary><div><p>Let the Thor run down until it turns off, then charge it to full once.</p></div></details>
+  </section>
+
+  <footer>
+    <p>Last updated 28 December 2026. Apps change quickly, so a menu may have moved. If something's wrong, <a href="https://github.com/mrsnicoleahall/thor-setup-guide/issues">tell me on GitHub</a>.</p>
+    <p>I'm just an owner. This guide isn't made by or connected to AYN, Nintendo or any of the apps here, and all names belong to their owners. The artwork was made for my Thor. Lettering is Orbitron and Exo 2, under the <a href="fonts/Orbitron-OFL.txt">SIL Open Font License</a>.</p>
+  </footer>
+</main>
+</div>
+
+<a class="home" href="#top" aria-label="Back to the tiles"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M6 9.5V20h12V9.5"/></svg></a>
+
+<script>
+// The top screen shows whichever tile is picked, the way Cocoon does.
+(() => {
+  const screen = document.getElementById('screen'), img = screen.querySelector('img');
+  const [name, line] = screen.querySelector('.now').children;
+  const tiles = [...document.querySelectorAll('.tile')];
+  const wide = matchMedia('(min-width:68rem)');
+  let reading = null;
+  const show = tile => {
+    if (!tile) { screen.removeAttribute('data-on'); img.src = 'img/hero-home.webp'; return; }
+    name.textContent = tile.textContent; line.textContent = tile.dataset.line;
+    img.src = 'img/hero-' + tile.hash.slice(1) + '.webp';
+    screen.setAttribute('data-on', '');
+  };
+  for (const t of tiles) {
+    t.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') show(t); });
+    t.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') show(wide.matches ? reading : null); });
+    t.addEventListener('focus', () => { if (t.matches(':focus-visible')) show(t); });
+    t.addEventListener('blur', () => show(wide.matches ? reading : null));
+  }
+  const sections = tiles.map(t => document.querySelector(t.hash)), home = document.querySelector('.home');
+  const track = () => {
+    home.classList.toggle('show', scrollY > innerHeight * .8);
+    const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+    const i = end ? sections.length - 1 : sections.findLastIndex(s => s.getBoundingClientRect().top < innerHeight * .35);
+    const now = tiles[i] || null;
+    if (now === reading) return;
+    reading = now;
+    for (const t of tiles) t === now ? t.setAttribute('aria-current', 'true') : t.removeAttribute('aria-current');
+    if (wide.matches) show(now);
+  };
+  addEventListener('scroll', track, { passive: true }); addEventListener('resize', track); track();
+})();
+</script>
+</body>
+</html>
